@@ -1,6 +1,5 @@
 
 CARBON FOOTPRINT
-
 CAUSES OF CARBON FOOTPRINT
 The huge amount of smoke emitted by the vehicles and the industrial emission causes pollution which in turn leads to global warming.
 The increasing number of vehicles and transportation leads to noise pollution.
