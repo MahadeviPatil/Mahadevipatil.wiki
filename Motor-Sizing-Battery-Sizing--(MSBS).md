@@ -1,6 +1,6 @@
 Find the torque required by the motor to full the mass m.
+https://photos.google.com/photo/AF1QipMNEE8huIYyO1EEWgUtZpM9IOg3quK4I1UQ2Mfh
 Pully diameter is D=10 cm
-
 Box is made up of
 L=5 cm
 B=5 cm
