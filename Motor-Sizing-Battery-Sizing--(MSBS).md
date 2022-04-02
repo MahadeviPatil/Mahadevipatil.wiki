@@ -1,5 +1,6 @@
 Find the torque required by the motor to full the mass m.
 Pully diameter is D=10 cm
+
 Box is made up of
 L=5 cm
 B=5 cm
@@ -15,3 +16,6 @@ M=75g
 T=f*d/2
 T=1.856*5
 T=0.232Nm
+now, T=2.364*100/9.81
+T=2.365*1.6
+T=3.564Kgcm
